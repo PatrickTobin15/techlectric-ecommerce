@@ -1,0 +1,103 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "price": 79.99,
+      "category": "Audio",
+      "series": "Standard Series",
+      "description": "Premium wireless headphones with crystal-clear sound quality. Perfect for everyday listening with comfortable over-ear design and long battery life.",
+      "image": "/images/headphones-beige.jpg",
+      "stock": 15,
+      "specifications": {
+        "batteryLife": "20 hours",
+        "connectivity": "Bluetooth 5.0",
+        "weight": "220g",
+        "color": "Beige & White"
+      }
+    },
+    {
+      "id": 2,
+      "name": "4K Smart TV",
+      "price": 499.99,
+      "category": "Display",
+      "series": "Home Entertainment",
+      "description": "A Stunning 55-inch 4K Smart TV with full HDR support, enjoy your favourite shows and movies with extremely vibrant colours and incredible detail. Built-in streaming apps included.",
+      "image": "/images/smart-tv.jpg",
+      "stock": 8,
+      "specifications": {
+        "screenSize": "55 inches",
+        "resolution": "4K Ultra HD (3840 x 2160)",
+        "weight": "15kg",
+        "smartFeatures": "Built-in Netflix, YouTube, Disney+, and Spotify!"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Gaming Laptop",
+      "price": 1299.99,
+      "category": "Computing",
+      "series": "Performance Series",
+      "description": "This is a high performing gaming laptop with an average graphics card and fast processor, featuring a vibrant display with high refresh rate for smooth gameplay.",
+      "image": "/images/gaming-laptop.jpg",
+      "stock": 5,
+      "specifications": {
+        "processor": "Intel Core i7",
+        "graphics": "NVIDIA RTX 3060",
+        "ram": "16GB DDR4",
+        "storage": "512GB NVMe SSD",
+        "display": "15.6\" 144Hz"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Bluetooth Speaker",
+      "price": 59.99,
+      "category": "Audio",
+      "series": "Portable Series",
+      "description": "Compact Bluetooth speaker with 360 degree sound and colorful LED lights, and a waterproof design making it perfect for outdoor adventures.",
+      "image": "/images/bluetooth-speaker.jpg",
+      "stock": 25,
+      "specifications": {
+        "batteryLife": "12 hours",
+        "connectivity": "Bluetooth 5.0",
+        "weight": "450g",
+        "waterproof": "IPX7 rated"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Mechanical Keyboard",
+      "price": 129.99,
+      "category": "Accessories",
+      "series": "Gaming Series",
+      "description": "Premium mechanical gaming keyboard with customizable RGB lighting. Tactile switches provide satisfying feedback for both gaming and typing.",
+      "image": "/images/mechanical-keyboard.jpg",
+      "stock": 12,
+      "specifications": {
+        "switchType": "Mechanical Blue",
+        "backlighting": "RGB customizable",
+        "connectivity": "USB-C wired",
+        "keycaps": "Double-shot PBT"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Wireless Noise-Cancelling Headphones",
+      "price": 249.99,
+      "category": "Audio",
+      "series": "Premium Series",
+      "description": "Premium wireless headphones with active noise cancellation. Enjoy immersive sound quality with 30-hour battery life and comfortable over-ear design. Perfect for travel, work, or leisure.",
+      "image": "/images/headphones-black.jpg",
+      "stock": 24,
+      "specifications": {
+        "batteryLife": "30 hours with ANC on, 40 hours with ANC off",
+        "connectivity": "Bluetooth 5.0 with multipoint pairing",
+        "weight": "250g",
+        "color": "Midnight Black",
+        "driverSize": "40mm custom drivers"
+      }
+    }
+  ],
+  "cart": []
+}
